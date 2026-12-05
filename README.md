@@ -2,7 +2,7 @@
 
 | **Name:** | Jebin Sundar S | **Reg. No.:** | 26019457 |
 |---|---|---|---|
-| **Date:** | 14-11-26 | **Batch / Section:** | 260DJ121 |
+| **Date:** | 14-11-2026 | **Batch / Section:** | 260DJ121 |
 
 ---
 
